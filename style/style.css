@@ -48,7 +48,6 @@ nav {
   /*grid-template-columns: 45% 55%; */
   gap: 48px;
   padding: 48px;
-  height: 100vh;
 }
 .image-box {
   overflow: hidden;
